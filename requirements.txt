@@ -1,0 +1,15 @@
+dotenv
+langgraph
+langchain
+langchain_openai
+langchain_community
+langchain_pinecone
+torch
+sacrebleu
+rouge-score
+bert-score
+transformers
+nltk
+textblob
+textstat 
+mauve-text
